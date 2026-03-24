@@ -1,0 +1,30 @@
+{
+  "name": "ai-dev-pipeline",
+  "version": "1.0.0",
+  "description": "AI-Augmented Development Pipelines — PR review, auto-docs, test generation, and changelog tools",
+  "type": "module",
+  "scripts": {
+    "review": "node src/pr-review/index.js",
+    "docs": "node src/auto-docs/index.js",
+    "testgen": "node src/test-gen/index.js",
+    "changelog": "node src/changelog/index.js",
+    "setup": "node scripts/setup.js"
+  },
+  "bin": {
+    "ai-review": "./src/pr-review/index.js",
+    "ai-docs": "./src/auto-docs/index.js",
+    "ai-testgen": "./src/test-gen/index.js",
+    "ai-changelog": "./src/changelog/index.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "commander": "^12.1.0",
+    "dotenv": "^16.4.7",
+    "glob": "^11.0.1"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "author": "Zagi Samuel"
+}
